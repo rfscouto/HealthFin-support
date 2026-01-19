@@ -1,0 +1,78 @@
+name: 💡 Feature Request
+description: Suggest an idea or improvement for HealthFin
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve HealthFin! Please describe your idea below.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What would you like to see?
+      description: A clear description of the feature or improvement
+      placeholder: Describe your idea...
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Is your request related to a problem or frustration?
+      placeholder: I'm always frustrated when...
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: How would it work?
+      description: Describe how you envision this feature working
+      placeholder: When I tap on X, it should...
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which area of the app?
+      description: Where would this feature be used?
+      options:
+        - Invoice Management
+        - Reimbursement Tracking
+        - Dashboard & Statistics
+        - Document Scanning
+        - iCloud Sync
+        - Settings
+        - General / Multiple areas
+        - Other
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: Which device(s)?
+      description: Is this feature specific to a device?
+      options:
+        - All devices
+        - iPhone
+        - iPad
+        - Mac
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Have you considered any alternative solutions or workarounds?
+      placeholder: I've tried...
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Mockups or examples
+      description: If you have any mockups, screenshots, or examples from other apps
+      placeholder: Drag and drop images here...
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Any other information about your request
+      placeholder: Add any other context here...

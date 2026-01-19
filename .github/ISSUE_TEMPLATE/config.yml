@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📧 Private Support
+    url: mailto:support@ruicouto.com
+    about: For private or sensitive inquiries, contact us directly via email
+  - name: 🌐 Website
+    url: https://healthfin.ruicouto.com
+    about: Visit our website for more information
+  - name: 🔒 Privacy Policy
+    url: https://healthfin.ruicouto.com/privacy.html
+    about: Read our privacy policy
